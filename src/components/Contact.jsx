@@ -13,8 +13,8 @@ import {
 } from 'lucide-react';
 import { profile } from '../data/skills';
 
-// TODO: Replace with your real Formspree endpoint (e.g. 'https://formspree.io/f/your_form_id')
-const FORMSPREE_ENDPOINT = '';
+// Set VITE_FORMSPREE_ENDPOINT in .env before deploying if using Formspree
+const FORMSPREE_ENDPOINT = import.meta.env.VITE_FORMSPREE_ENDPOINT || '';
 
 export default function Contact() {
   const [form, setForm] = useState({ name: '', email: '', message: '' });
