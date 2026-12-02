@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Roshan Kumar — Full Stack MERN &amp; AI Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Roshan Kumar — B.Tech CSE student and MERN Stack Developer building scalable full-stack products, microservices, and LangGraph AI systems."
+    />
+    <meta name="theme-color" content="#080A0F" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Roshan Kumar — Full Stack MERN &amp; AI Developer" />
+    <meta
+      property="og:description"
+      content="I don't just learn MERN — I build real products with it. Explore full-stack and AI-powered applications by Roshan Kumar."
+    />
+    <meta property="og:image" content="/roshan-photo.jpg" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('portfolio-theme');
+          var theme = saved === 'light' ? 'light' : 'dark';
+          var root = document.documentElement;
+          root.dataset.theme = theme;
+          if (theme === 'dark') root.classList.add('dark');
+          else root.classList.remove('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="antialiased selection:bg-accent/25 selection:text-emerald-700 dark:selection:text-emerald-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
